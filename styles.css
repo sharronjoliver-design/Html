@@ -1,0 +1,111 @@
+body {
+  background-color: rgb(74, 153, 222);
+}
+.heading {
+  color: navy;
+  font-size: 50px;
+  text-align: center;
+}
+.fire {
+  display: block;
+ width: 15%;
+ height: auto;
+ border: solid black;
+ margin-left: auto;
+ margin-right: auto;
+ 
+
+}
+.nickname {
+  color: navy;
+  font-size: 45px;
+  text-align: center;
+}
+.container-1 {
+  align-content: center;
+  color: navy;
+  justify-content: space-evenly;
+}
+.container-2 {
+  color: navy;
+   display: flex;
+}
+ul{
+  list-style-type: none;
+}
+.container-3 {
+  color: navy;
+   display: flex;
+}
+.container-4 {
+  color: navy;
+   display: flex;
+}
+.container-5 {
+  color: navy;
+  display: flex;
+}
+.container-6 {
+
+  color: navy;
+  font-size: 2em;
+  place-items: center;
+  justify-content: center;
+  flex-direction:column;
+}
+.navigation {
+  font-size: 30px;
+}
+#about-me {
+  font-size: 40px;
+  border: solid blueviolet;
+  display: inline-flex;
+  padding:10px;
+  background-color: blueviolet;
+}
+.bio {
+  font-size: 30px;
+}
+#courses {
+  font-size: 40px;
+  display: inline-flex;
+  padding: 10px;
+  border: solid green;
+  background-color: green;
+}
+#social {
+font-size: 40px;
+display: inline-flex;
+padding: 10px;
+border: solid orange;
+background-color: orange;
+}
+th,
+td {
+  border: 2px solid black;
+  background-color: blueviolet;
+  color: #ffffff;
+}
+table {
+  padding: 15px;
+  width: 100%;
+}
+.journey{
+  font-size: 30px;
+}
+footer{
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 40px;
+  flex-direction: column;
+  text-align: center;
+}
+.skillcheck{
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 40px;
+  flex-direction: column;
+  
+}
